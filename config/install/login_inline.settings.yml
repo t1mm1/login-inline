@@ -1,0 +1,12 @@
+user_edit_form_description:
+  value: '<p><strong>Select a user profile to login instantly without entering your username or password.</strong></p>
+  <p><strong>Security warning:</strong> This feature allows anyone with access to this device to login to user accounts without authentication.</p>
+  <p>For your protection, use this feature only on trusted, personal devices.</p>
+  <p><strong>Important:</strong> This module is intended for development (DEV) environments only and must never be enabled on production (PROD) sites.</p>'
+  format: "basic_html"
+login_inline_form_description:
+  value: '<p><strong>Select a user account below to quickly sign in without entering your username or password.</strong></p>
+  <p><strong>Security warning:</strong> Anyone with access to this device will be able to login to any listed account without authentication.</p>
+  <p>For your security, use this feature only on trusted, personal devices.</p>
+  <p><strong>Important:</strong> This module is intended strictly for development (DEV) environments and must not be enabled on production (PROD) sites.</p>'
+  format: "basic_html"

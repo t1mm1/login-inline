@@ -1,0 +1,8 @@
+name: Login Inline
+type: module
+description: 'Provides ability to inline login from login form.'
+core_version_requirement: ^11
+# configure: login_inline.settings
+package: Custom
+dependencies:
+  - drupal:user

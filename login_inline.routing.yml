@@ -1,0 +1,19 @@
+login_inline.login:
+  path: '/user/inline'
+  defaults:
+    _form: '\Drupal\login_inline\Form\LoginInlineForm'
+    _title: 'Inline'
+  requirements:
+    _user_is_logged_in: 'FALSE'
+  options:
+    _maintenance_access: TRUE
+
+login_inline.settings:
+  path: '/admin/config/people/login-inline'
+  defaults:
+    _form: '\Drupal\login_inline\Form\SettingsForm'
+    _title: 'Login inline'
+  requirements:
+    _permission: 'administer login inline configuration'
+  options:
+    _admin_route: TRUE

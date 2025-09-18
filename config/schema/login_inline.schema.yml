@@ -1,0 +1,10 @@
+login_inline.settings:
+  type: config_object
+  label: 'Login Inline settings'
+  mapping:
+    user_edit_form_description:
+      type: text_format
+      label: 'User edit form description'
+    login_inline_form_description:
+      type: text_format
+      label: 'Login inline form description'

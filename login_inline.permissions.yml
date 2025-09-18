@@ -1,0 +1,3 @@
+administer login inline configuration:
+  title: 'Administer login inline configuration'
+  description: 'Give ability to configure user inline login settings.'

@@ -1,0 +1,10 @@
+login_inline.login:
+  title: 'Inline'
+  route_name: login_inline.login
+  base_route: user.page
+  weight: -10
+
+entity.login_inline.collection:
+  title: 'Login inline'
+  route_name: entity.login_inline.collection
+  base_route: entity.user.collection

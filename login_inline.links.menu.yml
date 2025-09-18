@@ -1,0 +1,6 @@
+login_inline.settings:
+  title: 'Login Inline settings'
+  parent: user.admin_index
+  description: 'Configure Login Inline module.'
+  weight: -10
+  route_name: login_inline.settings

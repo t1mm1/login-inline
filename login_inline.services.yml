@@ -1,0 +1,11 @@
+services:
+  login_inline.helper:
+    class: Drupal\login_inline\LoginInlineHelper
+    arguments:
+      - '@entity_type.manager'
+      - '@messenger'
+      - '@request_stack'
+    public: true
+
+  Drupal\login_inline\LoginInlineHelper:
+    alias: 'login_inline.helper'
